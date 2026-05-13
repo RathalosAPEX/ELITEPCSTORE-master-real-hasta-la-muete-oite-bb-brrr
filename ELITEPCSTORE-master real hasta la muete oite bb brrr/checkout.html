@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Confirmar Pedido | ELITE PC PARTS 💻</title>
+
+<link rel="stylesheet" href="CSS/index.css">
+<link rel="stylesheet" href="CSS/toast.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+.titulocheckout {
+    font-family: "Orbitron", sans-serif;
+    color: rgb(0, 220, 255);
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.subtitulocheckout {
+    font-family: "Rajdhani", sans-serif;
+    color: rgba(0, 220, 255, 0.7);
+    font-size: 18px;
+    margin: 10px 0 0;
+}
+
+.contenidocheckout {
+    display: flex;
+    gap: 30px;
+    width: 100%;
+    align-items: flex-start;
+}
+
+.listacheckout {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.itemcheckout {
+    background-color: rgb(29, 30, 34);
+    border: 1px solid rgba(0, 220, 255, 0.18);
+    border-radius: 12px;
+    padding: 16px 20px;
+    display: grid;
+    grid-template-columns: 100px 1fr auto;
+    gap: 20px;
+    align-items: center;
+    transition: box-shadow 0.3s, border-color 0.3s;
+}
+
+.itemcheckout:hover {
+    box-shadow: 0 0 20px rgba(0, 220, 255, 0.15);
+    border-color: rgba(0, 220, 255, 0.4);
+}
+
+.itemcheckout img {
+    width: 100px;
+    height: 80px;
+    object-fit: contain;
+    background-color: rgb(18, 20, 26);
+    border-radius: 8px;
+    padding: 4px;
+}
+
+.itemnombrecheckout {
+    font-family: "Orbitron", sans-serif;
+    color: rgb(0, 220, 255);
+    font-size: 14px;
+    font-weight: 700;
+    margin: 0 0 6px 0;
+}
+
+.itemdetalle {
+    font-family: "Rajdhani", sans-serif;
+    color: rgba(0, 220, 255, 0.7);
+    font-size: 14px;
+    margin: 0;
+}
+
+.itemsubtotalcheckout {
+    font-family: "Orbitron", sans-serif;
+    color: rgb(0, 220, 255);
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* TARJETA RESUMEN */
+.tarjetaresumencheckout {
+    width: 340px;
+    background-color: rgb(29, 30, 34);
+    border: 1px solid rgba(0, 220, 255, 0.18);
+    border-radius: 12px;
+    padding: 24px 26px;
+    position: sticky;
+    top: 20px;
+}
+
+.tituloresumencheckout {
+    font-family: "Orbitron", sans-serif;
+    color: rgb(0, 220, 255);
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin: 0 0 10px;
+    text-align: center;
+}
+
+.filaresumen {
+    display: flex;
+    justify-content: space-between;
+    margin: 4px 0;
+}
+
+.etiquetaresumen {
+    color: rgba(0, 220, 255, 0.7);
+    font-family: "Rajdhani", sans-serif;
+    font-size: 15px;
+    margin: 4px 0;
+}
+
+.valorresumen {
+    color: rgb(0, 220, 255);
+    font-family: "Rajdhani", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    margin: 4px 0;
+}
+
+.etiquetatotal {
+    font-family: "Orbitron", sans-serif;
+    color: rgb(0, 220, 255);
+    font-size: 18px;
+    font-weight: 700;
+    margin: 8px 0;
+}
+
+.valortotal {
+    font-family: "Orbitron", sans-serif;
+    color: rgb(0, 220, 255);
+    font-size: 22px;
+    font-weight: 700;
+    margin: 8px 0;
+}
+
+/* INFO USUARIO */
+.tarjetausuario {
+    background-color: rgb(18, 20, 26);
+    border: 1px solid rgba(0, 220, 255, 0.2);
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin: 16px 0;
+}
+
+.infousuario {
+    font-family: "Rajdhani", sans-serif;
+    color: rgba(0, 220, 255, 0.8);
+    font-size: 14px;
+    margin: 3px 0;
+}
+
+.infousuario span {
+    color: rgb(0, 220, 255);
+    font-weight: 700;
+}
+
+/* BOTON CONFIRMAR */
+.botonconfirmar {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    background-color: rgb(0, 220, 255);
+    color: black;
+    font-family: "Orbitron", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    letter-spacing: 1px;
+    margin-top: 16px;
+    transition: background-color 0.3s, box-shadow 0.3s, transform 0.2s;
+}
+
+.botonconfirmar:hover {
+    background-color: rgb(0, 180, 210);
+    box-shadow: 0 0 20px rgba(0, 220, 255, 0.5);
+    transform: scale(1.03);
+}
+
+/* PANTALLA DE EXITO */
+.exitocontainer {
+    text-align: center;
+    padding: 80px 20px;
+    display: none;
+}
+
+.iconoexito {
+    font-size: 80px;
+    margin-bottom: 20px;
+}
+
+.tituloexito {
+    font-family: "Orbitron", sans-serif;
+    color: rgb(0, 255, 136);
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin: 0 0 12px;
+    text-shadow: 0 0 20px rgba(0, 255, 136, 0.5);
+}
+
+.textoexito {
+    font-family: "Rajdhani", sans-serif;
+    color: rgba(0, 220, 255, 0.7);
+    font-size: 18px;
+    margin: 0 0 30px;
+}
+
+.numeropedido {
+    font-family: "Orbitron", sans-serif;
+    color: rgb(0, 220, 255);
+    font-size: 14px;
+    background-color: rgb(29, 30, 34);
+    border: 1px solid rgba(0, 220, 255, 0.3);
+    border-radius: 8px;
+    padding: 10px 20px;
+    display: inline-block;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+/* VACIO */
+.checkoutvacio {
+    text-align: center;
+    padding: 80px 20px;
+    display: none;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- MINI MENU -->
+<ul class="minimenu">
+    <li><a href="entrar.html">Iniciar sesión</a></li>
+    <li><a href="registro.html">Registrarse</a></li>
+    <li><a href="carrito.html">🛒 Carrito <span class="contadormini" id="contadorCarrito">0</span></a></li>
+</ul>
+
+<hr>
+
+<!-- MENU -->
+<nav class="navprincipal">
+    <div class="logonav">
+        <img src="Imagenes/Imagenes_index/logo.png" width="65%">
+    </div>
+    <ul class="menuprincipal">
+        <li><a href="index.html">INICIO</a></li>
+        <li><a href="products.html">PRODUCTOS</a></li>
+        <li><a href="servicios.html">SERVICIOS</a></li>
+        <li><a href="contacto.html">CONTÁCTANOS</a></li>
+        <li><a href="ubicanos.html">UBÍCANOS</a></li>
+    </ul>
+</nav>
+
+<hr>
+
+<br><br>
+
+<!-- TITULO -->
+<h2 class="titulocheckout" align="center">CONFIRMAR PEDIDO</h2>
+<p class="subtitulocheckout" align="center" id="subtituloCheckout">Revisa tu pedido antes de confirmar</p>
+
+<br><br>
+
+<!-- CONTENIDO PRINCIPAL -->
+<div id="contenidoCheckout" class="contenidocheckout">
+
+    <!-- LISTA DE PRODUCTOS -->
+    <div class="listacheckout" id="listaCheckout"></div>
+
+    <div class="espaciador" style="width:30px;"></div>
+
+    <!-- RESUMEN -->
+    <div class="tarjetaresumencheckout">
+
+        <h3 class="tituloresumencheckout">RESUMEN</h3>
+        <hr>
+
+        <div class="filaresumen">
+            <p class="etiquetaresumen">Subtotal</p>
+            <p class="valorresumen" id="checkoutSubtotal">S/. 0.00</p>
+        </div>
+        <div class="filaresumen">
+            <p class="etiquetaresumen">IGV (18%)</p>
+            <p class="valorresumen" id="checkoutIgv">S/. 0.00</p>
+        </div>
+        <div class="filaresumen">
+            <p class="etiquetaresumen">Envío</p>
+            <p class="valorresumen" id="checkoutEnvio">S/. 0.00</p>
+        </div>
+
+        <hr>
+
+        <div class="filaresumen">
+            <p class="etiquetatotal">TOTAL</p>
+            <p class="valortotal" id="checkoutTotal">S/. 0.00</p>
+        </div>
+
+        <!-- INFO USUARIO -->
+        <div class="tarjetausuario" id="infoUsuario"></div>
+
+        <button class="botonconfirmar" id="btnConfirmar">CONFIRMAR PEDIDO →</button>
+
+        <p align="center" style="margin-top:14px;">
+            <a class="linkseguir" href="carrito.html" style="color:rgba(0,220,255,0.6); font-family:Rajdhani,sans-serif; font-size:13px; text-decoration:none;">← Volver al carrito</a>
+        </p>
+
+    </div>
+
+</div>
+
+<!-- CARRITO VACIO -->
+<div class="checkoutvacio" id="checkoutVacio">
+    <p style="font-size:80px; opacity:0.4;">🛒</p>
+    <h3 style="font-family:Orbitron,sans-serif; color:rgb(0,220,255);">No hay productos en el carrito</h3>
+    <p style="font-family:Rajdhani,sans-serif; color:rgba(0,220,255,0.7);">Agrega productos antes de confirmar tu pedido.</p>
+    <p align="center"><a class="botondereferencia" href="products.html" style="color:cyan; font-family:Orbitron,sans-serif; font-size:12px; text-decoration:none; padding:12px 30px; border:1px solid rgb(0,140,180); border-radius:8px;">VER PRODUCTOS →</a></p>
+</div>
+
+<!-- PANTALLA EXITO -->
+<div class="exitocontainer" id="exitoContainer">
+    <p class="iconoexito">✅</p>
+    <h2 class="tituloexito">¡PEDIDO CONFIRMADO!</h2>
+    <p class="textoexito" id="mensajeExito">Gracias por tu compra. Pronto recibirás más información.</p>
+    <p class="numeropedido" id="numeroPedido"></p>
+    <p align="center">
+        <a href="index.html" style="color:cyan; font-family:Orbitron,sans-serif; font-size:12px; text-decoration:none; padding:12px 30px; border:1px solid rgb(0,140,180); border-radius:8px; transition:all 0.3s;">IR AL INICIO →</a>
+    </p>
+</div>
+
+<br><br>
+
+<p class="footer">© 2025 Elite PC Parts — Todos los derechos reservados</p>
+
+<script src="js/carrito-lib.js"></script>
+<script src="js/navbar.js"></script>
+<script src="js/checkout.js"></script>
+
+</body>
+</html>

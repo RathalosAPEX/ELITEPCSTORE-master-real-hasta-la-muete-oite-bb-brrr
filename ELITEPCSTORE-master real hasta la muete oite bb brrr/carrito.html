@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Carrito | ELITE PC PARTS 💻</title>
+
+<link rel="stylesheet" href="CSS/index.css">
+<link rel="stylesheet" href="CSS/carrito.css">
+<link rel="stylesheet" href="CSS/toast.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- MINI MENU -->
+<ul class="minimenu">
+<li><a href="entrar.html">Iniciar sesión</a></li>
+<li><a href="registro.html">Registrarse</a></li>
+<li><a class="activo" href="carrito.html">🛒 Carrito <span class="contadormini" id="contadorCarrito">0</span></a></li>
+</ul>
+
+<hr>
+
+<!-- MENU -->
+<nav class="navprincipal">
+    <div class="logonav">
+        <img src="Imagenes/Imagenes_index/logo.png" width="65%">
+    </div>
+    <ul class="menuprincipal">
+        <li><a href="index.html">INICIO</a></li>
+        <li><a href="products.html">PRODUCTOS</a></li>
+        <li><a href="servicios.html">SERVICIOS</a></li>
+        <li><a href="contacto.html">CONTÁCTANOS</a></li>
+        <li><a href="ubicanos.html">UBÍCANOS</a></li>
+    </ul>
+</nav>
+
+<hr>
+
+<br><br>
+
+<h2 class="titulocarrito" align="center">MI CARRITO</h2>
+<p class="subtitulocarrito" align="center" id="subtituloCarrito">Revisa tus productos antes de pagar</p>
+
+<br><br>
+
+<!-- CONTENIDO PRINCIPAL -->
+<div class="contenidocarrito" id="contenidoCarrito">
+
+    <!-- COLUMNA IZQUIERDA: LISTA DE PRODUCTOS -->
+    <div class="listacarrito" id="listaProductos">
+        <!-- Aquí se inyectan los ítems por JS -->
+    </div>
+
+    <div class="espaciador"></div>
+
+    <!-- COLUMNA DERECHA: RESUMEN -->
+    <div class="tarjetaresumen">
+
+        <h3 class="tituloresumen" align="center">RESUMEN DE COMPRA</h3>
+
+        <hr>
+
+        <div class="filaresumen">
+            <p class="etiquetaresumen">Subtotal</p>
+            <p class="valorresumen" id="resumenSubtotal">S/. 0.00</p>
+        </div>
+
+        <div class="filaresumen">
+            <p class="etiquetaresumen">IGV (18%)</p>
+            <p class="valorresumen" id="resumenIgv">S/. 0.00</p>
+        </div>
+
+        <div class="filaresumen">
+            <p class="etiquetaresumen">Envío</p>
+            <p class="valorresumen" id="resumenEnvio">S/. 0.00</p>
+        </div>
+
+        <hr>
+
+        <div class="filaresumen filatotal">
+            <p class="etiquetatotal">TOTAL</p>
+            <p class="valortotal" id="resumenTotal">S/. 0.00</p>
+        </div>
+
+        <p class="hintenvio" id="hintEnvio">Envío gratis en compras sobre S/ 300</p>
+
+        <p align="center">
+            <a class="botoncomprar" href="#" id="btnComprar">COMPRAR AHORA →</a>
+        </p>
+
+        <p align="center">
+            <a class="botonvaciar" href="#" id="btnVaciar">Vaciar carrito</a>
+        </p>
+
+        <p align="center">
+            <a class="linkseguir" href="products.html">← Seguir comprando</a>
+        </p>
+
+    </div>
+
+</div>
+
+<!-- MENSAJE CARRITO VACIO -->
+<div class="carritovacio" id="carritoVacio" style="display:none;">
+    <p class="iconovacio">🛒</p>
+    <h3 class="tituloVacio">Tu carrito está vacío</h3>
+    <p class="textoVacio">Parece que aún no agregaste productos. ¡Explorá nuestro catálogo!</p>
+    <p align="center">
+        <a class="botoncomprar" href="products.html">VER PRODUCTOS →</a>
+    </p>
+</div>
+
+<br><br>
+
+<p class="footer">© 2025 Elite PC Parts — Todos los derechos reservados</p>
+
+<script src="js/carrito.js"></script>
+<script src="js/navbar.js"></script>
+
+</body>
+</html>

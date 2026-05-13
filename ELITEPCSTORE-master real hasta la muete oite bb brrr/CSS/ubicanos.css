@@ -1,0 +1,142 @@
+/* NAV */
+nav.navprincipal {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+div.logonav {
+    width: 25%;
+    text-align: center;
+}
+
+/* SUBTITULO */
+.subtitulopagina {
+    font-size: 26px;
+    text-shadow: 0 0 16px rgba(0, 220, 255, 0.5);
+}
+
+/* MAPA + SEDE LIMA */
+div.contenidoubicanos {
+    display: flex;
+    width: 80%;
+    margin: 0 auto;
+    align-items: center;
+    gap: 2%;
+}
+
+div.bloqueizquierdo {
+    width: 58%;
+}
+
+div.bloquederecho {
+    width: 40%;
+    text-align: center;
+}
+
+/* OTRAS SEDES */
+div.otrassedes {
+    display: flex;
+    width: 80%;
+    margin: 0 auto;
+    gap: 2%;
+    justify-content: center;
+}
+
+div.sedeitem {
+    flex: 1;
+    text-align: center;
+}
+
+h3.subtitulo {
+    font-family: "Orbitron", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: rgb(0, 220, 255);
+    text-shadow: 0 0 14px rgba(0, 220, 255, 0.9);
+}
+
+.imagenmapa {
+    width: 100%;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 220, 255, 0.3);
+}
+
+.imagenlima {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 220, 255, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.imagenlima:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(0, 220, 255, 0.3);
+}
+
+.imagenarequipa {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 220, 255, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.imagenarequipa:hover {
+    transform: translateX(-10px);
+    box-shadow: 0 0 20px rgba(0, 220, 255, 0.3);
+}
+
+.imagencusco {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 220, 255, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.imagencusco:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(0, 220, 255, 0.3);
+}
+
+.imagentrujillo {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 220, 255, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.imagentrujillo:hover {
+    transform: translateX(10px);
+    box-shadow: 0 0 20px rgba(0, 220, 255, 0.3);
+}
+
+.titulosede {
+    font-family: "Orbitron", sans-serif;
+    font-size: 20px;
+    color: rgb(0, 220, 255);
+    margin: 10px 0 4px 0;
+    text-shadow: 0 0 14px rgba(0, 220, 255, 0.9);
+}
+
+.direccionsede {
+    font-size: 14px;
+    color: rgba(0, 220, 255, 0.7);
+    margin: 0;
+}
+
+p.footer {
+    text-align: center;
+    padding: 22px 0;
+    color: rgba(0, 220, 255, 0.3);
+    font-size: 13px;
+    border-top: 1px solid rgba(0, 220, 255, 0.1);
+    margin-top: 20px;
+}

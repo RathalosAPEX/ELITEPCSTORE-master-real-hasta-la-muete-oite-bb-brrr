@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELITE PC PARTS 💻</title>
+    <link rel="stylesheet" href="CSS/products.css">
+    <link rel="stylesheet" href="CSS/toast.css">
+    <link rel="stylesheet" href="CSS/comparacion.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- MINIMENU -->
+<ul class="minimenu">
+    <li><a href="entrar.html">Iniciar sesión</a></li>
+    <li><a href="registro.html">Registrarse</a></li>
+    <li><a href="carrito.html">🛒 Carrito (<span id="contadorCarrito">0</span>)</a></li>
+</ul>
+
+<hr>
+
+<!-- MENU -->
+<nav class="navprincipal">
+    <div class="logonav">
+        <img src="Imagenes/Imagenes_index/logo.png" width="65%">
+    </div>
+    <ul class="menuprincipal">
+        <li><a href="index.html">INICIO</a></li>
+        <li><a class="activo" href="products.html">PRODUCTOS</a></li>
+        <li><a href="servicios.html">SERVICIOS</a></li>
+        <li><a href="contacto.html">CONTÁCTANOS</a></li>
+        <li><a href="ubicanos.html">UBÍCANOS</a></li>
+    </ul>
+</nav>
+
+<hr>
+
+<br><br><br>
+
+<!-- CONTENIDO PRINCIPAL -->
+<div class="contenidoproductos">
+
+    <!-- SIDEBAR CATEGORIAS -->
+    <aside class="categoria-card">
+        <h3>Categorías</h3>
+        <hr>
+        <ul>
+            <li>Monitores</li>
+            <li>Mouse</li>
+            <li>Procesadores</li>
+            <li>Tarjetas de video</li>
+            <li>Fuente de poder</li>
+            <li>Memoria RAM</li>
+            <li>Cases</li>
+            <li>Teclados</li>
+            <li>Placa madre</li>
+        </ul>
+    </aside>
+
+   <!-- ZONA PRODUCTOS -->
+<div class="zona-productos">
+
+    <!-- BARRA DE FILTROS -->
+    <div class="barra-filtros">
+        <div class="filtros-fila">
+            <input type="text" id="inputBusqueda" placeholder="🔍 Buscar producto..." oninput="aplicarFiltros()">
+            <input type="number" id="precioMin" placeholder="Precio mín." oninput="aplicarFiltros()">
+            <input type="number" id="precioMax" placeholder="Precio máx." oninput="aplicarFiltros()">
+            <button class="btn-limpiar" onclick="limpiarFiltros()">✕ Limpiar filtros</button>
+        </div>
+        <div class="filtros-categorias" id="filtroCategorias">
+            <button class="btn-cat activo" data-cat="Todos" onclick="toggleCategoria(this)">Todos</button>
+            <button class="btn-cat" data-cat="Tarjeta de Video" onclick="toggleCategoria(this)">GPU</button>
+            <button class="btn-cat" data-cat="Procesador" onclick="toggleCategoria(this)">CPU</button>
+            <button class="btn-cat" data-cat="Memoria RAM" onclick="toggleCategoria(this)">RAM</button>
+            <button class="btn-cat" data-cat="Placa madre" onclick="toggleCategoria(this)">Placa madre</button>
+            <button class="btn-cat" data-cat="Monitor" onclick="toggleCategoria(this)">Monitor</button>
+            <button class="btn-cat" data-cat="Teclado" onclick="toggleCategoria(this)">Teclado</button>
+        </div>
+        <p class="resultado-conteo" id="resultadoConteo"></p>
+    </div>
+
+    <!-- GRID DE PRODUCTOS (se genera con JS) -->
+    <div class="gridproductos" id="gridProductos"></div>
+
+    <!-- PAGINACION -->
+    <div class="paginacion" id="paginacion"></div>
+
+</div>
+
+</div>
+
+<!-- BARRA DE COMPARACIÓN -->
+<div id="barraComparacion">
+    <span class="barra-info" id="contadorComparacion">0 productos seleccionados</span>
+    <div class="barra-acciones">
+        <button id="btnLimpiarComparacion" onclick="limpiarComparacion()">🗑 Limpiar comparación</button>
+        <button id="btnCompararAhora" class="deshabilitado" disabled onclick="abrirComparacion()">Comparar ahora ▶</button>
+    </div>
+</div>
+
+<!-- MODAL COMPARACIÓN -->
+<div id="modalComparacion">
+    <div class="modal-contenido">
+        <div class="modal-header">
+            <h2>⇄ COMPARAR PRODUCTOS</h2>
+            <button class="btn-cerrar-modal" onclick="cerrarComparacion()">✕</button>
+        </div>
+        <div id="cuerpoComparacion"></div>
+    </div>
+</div>
+
+<br><br>
+<p class="footer">© 2025 Elite PC Parts — Todos los derechos reservados</p>
+
+<!-- Libreria del carrito -->
+<script src="JS/carrito-lib.js"></script>
+<!-- Script de productos y paginacion -->
+<script src="JS/products.js"></script>
+<script src="js/navbar.js"></script>
+
+</body>
+</html>

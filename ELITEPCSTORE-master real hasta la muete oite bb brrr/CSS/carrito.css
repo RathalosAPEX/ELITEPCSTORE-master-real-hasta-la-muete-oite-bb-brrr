@@ -1,0 +1,369 @@
+/* ============================================
+   CARRITO.CSS — estructura estilo index/contacto
+   ============================================ */
+
+
+/* CONTADOR DEL MINIMENU */
+.contadormini {
+    display: inline-block;
+    background-color: rgb(0, 220, 255);
+    color: black;
+    font-family: "Orbitron", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 1px 7px;
+    border-radius: 10px;
+    margin-left: 4px;
+}
+
+
+/* TITULOS */
+h2.titulocarrito {
+    font-family: "Orbitron", sans-serif;
+    color: rgb(0, 220, 255);
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+p.subtitulocarrito {
+    font-family: "Rajdhani", sans-serif;
+    color: rgba(0, 220, 255, 0.7);
+    font-size: 18px;
+    margin: 10px 0 0;
+}
+
+
+/* CONTENIDO: 2 COLUMNAS */
+div.contenidocarrito {
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+}
+
+div.listacarrito {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+div.espaciador {
+    width: 30px;
+}
+
+
+/* ============================================
+   TARJETAS DE CADA ITEM DEL CARRITO
+   ============================================ */
+div.itemcarrito {
+    background-color: rgb(29, 30, 34);
+    border: 1px solid rgba(0, 220, 255, 0.18);
+    border-radius: 12px;
+    padding: 16px 20px;
+    display: grid;
+    grid-template-columns: 100px 1fr auto;
+    gap: 20px;
+    align-items: center;
+    transition: box-shadow 0.3s, border-color 0.3s;
+}
+
+div.itemcarrito:hover {
+    box-shadow: 0 0 20px rgba(0, 220, 255, 0.18);
+    border-color: rgba(0, 220, 255, 0.5);
+}
+
+img.itemimg {
+    width: 100px;
+    height: 80px;
+    object-fit: contain;
+    background-color: rgb(18, 20, 26);
+    border-radius: 8px;
+    padding: 4px;
+}
+
+div.iteminfo {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+p.itemnombre {
+    font-family: "Orbitron", sans-serif;
+    color: rgb(0, 220, 255);
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0;
+}
+
+p.itemprecio {
+    font-family: "Rajdhani", sans-serif;
+    color: rgba(0, 220, 255, 0.7);
+    font-size: 14px;
+    margin: 0;
+}
+
+p.itemprecio strong {
+    color: rgb(0, 220, 255);
+    font-weight: 700;
+}
+
+
+/* CONTROL DE CANTIDAD */
+div.itemcantidad {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 6px;
+}
+
+button.botoncantidad {
+    width: 28px;
+    height: 28px;
+    background-color: rgb(18, 20, 26);
+    border: 1px solid rgba(0, 220, 255, 0.4);
+    border-radius: 6px;
+    color: rgb(0, 220, 255);
+    font-family: "Orbitron", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+button.botoncantidad:hover:not(:disabled) {
+    background-color: rgb(0, 220, 255);
+    color: black;
+}
+
+button.botoncantidad:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+span.cantidadnum {
+    min-width: 30px;
+    text-align: center;
+    color: rgb(0, 220, 255);
+    font-family: "Orbitron", sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+
+/* ACCIONES DE LA DERECHA */
+div.itemacciones {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+p.itemsubtotal {
+    font-family: "Orbitron", sans-serif;
+    color: rgb(0, 220, 255);
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0;
+}
+
+button.botoneliminar {
+    background: none;
+    border: 1px solid transparent;
+    color: rgba(255, 120, 140, 0.7);
+    font-size: 18px;
+    cursor: pointer;
+    padding: 4px 10px;
+    border-radius: 6px;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+button.botoneliminar:hover {
+    background-color: rgba(255, 100, 120, 0.15);
+    border-color: rgba(255, 100, 120, 0.4);
+}
+
+
+/* ============================================
+   TARJETA RESUMEN (columna derecha)
+   ============================================ */
+div.tarjetaresumen {
+    width: 340px;
+    background-color: rgb(29, 30, 34);
+    border: 1px solid rgba(0, 220, 255, 0.18);
+    border-radius: 12px;
+    padding: 24px 26px;
+    position: sticky;
+    top: 20px;
+}
+
+h3.tituloresumen {
+    font-family: "Orbitron", sans-serif;
+    color: rgb(0, 220, 255);
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin: 0 0 10px;
+}
+
+div.filaresumen {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2px 0;
+}
+
+p.etiquetaresumen {
+    color: rgba(0, 220, 255, 0.7);
+    font-family: "Rajdhani", sans-serif;
+    font-size: 15px;
+    margin: 4px 0;
+}
+
+p.valorresumen {
+    color: rgb(0, 220, 255);
+    font-family: "Rajdhani", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    margin: 4px 0;
+}
+
+div.filatotal {
+    margin-top: 6px;
+}
+
+p.etiquetatotal {
+    font-family: "Orbitron", sans-serif;
+    color: rgb(0, 220, 255);
+    font-size: 18px;
+    font-weight: 700;
+    margin: 8px 0;
+}
+
+p.valortotal {
+    font-family: "Orbitron", sans-serif;
+    color: rgb(0, 220, 255);
+    font-size: 22px;
+    font-weight: 700;
+    margin: 8px 0;
+}
+
+p.hintenvio {
+    font-family: "Rajdhani", sans-serif;
+    color: rgba(0, 220, 255, 0.55);
+    font-size: 12px;
+    font-style: italic;
+    text-align: center;
+    margin: 6px 0 16px;
+}
+
+
+/* BOTON COMPRAR (estilo botondereferencia) */
+a.botoncomprar {
+    display: inline-block;
+    color: cyan;
+    font-family: "Orbitron", sans-serif;
+    font-size: 13px;
+    text-decoration: none;
+    padding: 12px 28px;
+    border: 1px solid rgb(0, 140, 180);
+    border-radius: 8px;
+    transition: background-color 0.3s, color 0.3s, box-shadow 0.3s, transform 0.2s;
+    letter-spacing: 1px;
+}
+
+a.botoncomprar:hover {
+    background-color: rgb(0, 220, 255);
+    color: black;
+    box-shadow: 0 0 20px rgba(0, 220, 255, 0.5);
+    transform: scale(1.04);
+}
+
+
+/* BOTON VACIAR (más sutil) */
+a.botonvaciar {
+    display: inline-block;
+    color: rgba(255, 120, 140, 0.8);
+    font-family: "Rajdhani", sans-serif;
+    font-size: 13px;
+    text-decoration: none;
+    padding: 8px 20px;
+    border: 1px solid rgba(255, 120, 140, 0.4);
+    border-radius: 8px;
+    margin-top: 10px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+a.botonvaciar:hover {
+    background-color: rgba(255, 100, 120, 0.12);
+    color: rgb(255, 150, 170);
+}
+
+
+/* LINK SEGUIR COMPRANDO */
+a.linkseguir {
+    display: inline-block;
+    margin-top: 14px;
+    color: rgba(0, 220, 255, 0.6);
+    font-family: "Rajdhani", sans-serif;
+    font-size: 13px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a.linkseguir:hover {
+    color: rgb(0, 220, 255);
+}
+
+
+/* ============================================
+   CARRITO VACIO
+   ============================================ */
+div.carritovacio {
+    text-align: center;
+    padding: 60px 20px 80px;
+}
+
+p.iconovacio {
+    font-size: 80px;
+    margin: 0 0 10px;
+    opacity: 0.4;
+}
+
+h3.tituloVacio {
+    font-family: "Orbitron", sans-serif;
+    color: rgb(0, 220, 255);
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0 0 10px;
+    letter-spacing: 1px;
+}
+
+p.textoVacio {
+    color: rgba(0, 220, 255, 0.7);
+    font-family: "Rajdhani", sans-serif;
+    font-size: 16px;
+    margin: 0 0 24px;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    div.contenidocarrito { flex-direction: column; }
+    div.espaciador { height: 20px; width: 0; }
+    div.tarjetaresumen { width: 100%; position: static; box-sizing: border-box; }
+}
+
+@media (max-width: 600px) {
+    div.itemcarrito { grid-template-columns: 80px 1fr; }
+    div.itemacciones {
+        grid-column: 1 / -1;
+        flex-direction: row;
+        justify-content: space-between;
+        padding-top: 10px;
+        border-top: 1px dashed rgba(0, 220, 255, 0.18);
+    }
+    img.itemimg { width: 80px; height: 70px; }
+}

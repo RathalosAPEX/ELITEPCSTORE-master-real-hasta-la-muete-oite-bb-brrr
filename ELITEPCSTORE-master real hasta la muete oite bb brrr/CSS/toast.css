@@ -1,0 +1,42 @@
+/* ============================================
+   TOAST — Mensajes amigables (no bloqueantes)
+   ============================================ */
+.toast {
+    position: fixed;
+    top: 30px;
+    right: 30px;
+    background: rgba(20, 25, 35, 0.95);
+    border: 1px solid rgb(0, 220, 255);
+    color: rgb(0, 220, 255);
+    padding: 14px 22px;
+    border-radius: 10px;
+    font-family: "Rajdhani", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    box-shadow: 0 4px 20px rgba(0, 220, 255, 0.4);
+    z-index: 9999;
+    opacity: 0;
+    transform: translateX(50px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    max-width: 320px;
+}
+
+/* Cuando aparece */
+.toast.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Variante de exito (verde) */
+.toast.toast-exito {
+    border-color: #00ff88;
+    color: #00ff88;
+    box-shadow: 0 4px 20px rgba(0, 255, 136, 0.4);
+}
+
+/* Variante de error (rojo) */
+.toast.toast-error {
+    border-color: #ff5555;
+    color: #ff5555;
+    box-shadow: 0 4px 20px rgba(255, 85, 85, 0.4);
+}

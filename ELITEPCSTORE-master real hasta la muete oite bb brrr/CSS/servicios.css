@@ -1,0 +1,188 @@
+body {
+    margin: 0;
+    padding: 0 40px;
+    background-color: rgb(18, 20, 26);
+    color: rgb(0, 220, 255);
+    font-family: "Rajdhani", sans-serif;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid rgba(0, 220, 255, 0.12);
+    margin: 4px 0;
+}
+
+/* MINI MENU */
+ul.minimenu {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    padding: 2px 0;
+    margin: 0;
+}
+
+ul.minimenu li a {
+    text-decoration: none;
+    font-size: 14px;
+    padding: 6px 12px;
+    color: rgb(0, 220, 255);
+    transition: color 0.3s;
+}
+
+ul.minimenu li a:hover { color: white; }
+
+ul.minimenu li a.activo {
+    background-color: rgb(0, 220, 255);
+    color: black;
+    border-radius: 8px;
+}
+
+/* NAV */
+nav.navprincipal {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+div.logonav {
+    width: 25%;
+    text-align: center;
+}
+
+/* MENU */
+ul.menuprincipal {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px;
+    margin: 0;
+    flex: 1;
+}
+
+ul.menuprincipal li a {
+    text-decoration: none;
+    font-size: 21px;
+    padding: 10px 20px;
+    margin: 0 5px;
+    color: cyan;
+    font-family: "Rajdhani", sans-serif;
+    font-weight: 700;
+    transition: color 0.3s, background-color 0.3s, box-shadow 0.3s;
+}
+
+ul.menuprincipal li a:hover {
+    color: rgb(0, 220, 255);
+    background-color: rgba(0, 220, 255, 0.08);
+    border-radius: 8px;
+    box-shadow: 0 0 12px rgba(0, 220, 255, 0.2);
+}
+
+ul.menuprincipal li a.activo {
+    background-color: rgb(0, 220, 255);
+    color: black;
+    border-radius: 8px;
+}
+
+/* TITULO */
+h2.titulservicios {
+    text-align: center;
+    font-family: "Orbitron", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: rgb(0, 220, 255);
+    margin: 0;
+    padding: 0;
+}
+
+/* GRID DE SERVICIOS */
+div.tablaservicios {
+    display: flex;
+    gap: 1%;
+    width: 100%;
+}
+
+/* CARD DE SERVICIO */
+div.cardservicio {
+    flex: 1;
+    background-color: rgb(14, 15, 20);
+    border: 1px solid rgba(0, 220, 255, 0.2);
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow 0.4s, transform 0.4s;
+}
+
+div.cardservicio:hover {
+    box-shadow: 0 0 30px rgba(0, 220, 255, 0.2), 0 8px 32px rgba(0, 0, 0, 0.5);
+    transform: translateY(-6px);
+}
+
+/* IMAGEN */
+div.cajaimagenservicio {
+    background-color: rgb(18, 20, 28);
+}
+
+div.cajaimagenservicio img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 16px 16px 0 0;
+    display: block;
+}
+
+/* TEXTO */
+div.cajatextoservicio {
+    padding: 20px 24px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+p.nombresservicio {
+    font-family: "Orbitron", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+    margin: 0 0 10px 0;
+    padding: 0;
+}
+
+p.descripcionservicio {
+    font-family: "Rajdhani", sans-serif;
+    font-size: 18px;
+    color: rgba(0, 220, 255, 0.6);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* BOTON */
+a.botonsolicitar {
+    font-family: "Orbitron", sans-serif;
+    font-size: 14px;
+    color: rgb(0, 220, 255);
+    text-decoration: none;
+    border: 1px solid rgba(0, 220, 255, 0.4);
+    padding: 8px 26px;
+    border-radius: 6px;
+    display: inline-block;
+    transition: background-color 0.3s, color 0.3s, box-shadow 0.3s, transform 0.2s;
+}
+
+a.botonsolicitar:hover {
+    background-color: rgb(0, 220, 255);
+    color: black;
+    box-shadow: 0 0 16px rgba(0, 220, 255, 0.5);
+    transform: scale(1.04);
+}
+
+/* FOOTER */
+p.footer {
+    text-align: center;
+    padding: 22px 0;
+    color: rgba(0, 220, 255, 0.3);
+    font-size: 13px;
+    border-top: 1px solid rgba(0, 220, 255, 0.1);
+    margin-top: 20px;
+}

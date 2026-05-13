@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<title>Registro | Elite PC Parts</title>
+
+<link rel="stylesheet" href="CSS/index.css">
+<link rel="stylesheet" href="CSS/registro.css">
+<link rel="stylesheet" href="CSS/toast.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<ul class="minimenu">
+<li><a href="entrar.html">Iniciar sesión</a></li>
+<li><a class="activo" href="registro.html">Registrarse</a></li>
+<li><a href="carrito.html">Carrito</a></li>
+</ul>
+
+<hr>
+
+<!-- MENU -->
+<nav class="navprincipal">
+    <div class="logonav">
+        <img src="Imagenes/Imagenes_index/logo.png" width="65%">
+    </div>
+    <ul class="menuprincipal">
+        <li><a href="index.html">INICIO</a></li>
+        <li><a href="products.html">PRODUCTOS</a></li>
+        <li><a href="servicios.html">SERVICIOS</a></li>
+        <li><a href="contacto.html">CONTÁCTANOS</a></li>
+        <li><a href="ubicanos.html">UBÍCANOS</a></li>
+    </ul>
+</nav>
+
+<hr>
+
+<br><br>
+
+<!-- FORMULARIO DE REGISTRO -->
+<form id="formRegistro" class="tarjetaregistro">
+
+<p class="subtituloentrar">Crea tu cuenta gratis</p>
+
+<hr class="lineaentrar">
+
+<br>
+
+<div class="tablacampos">
+
+<div class="fila">
+<div class="campo">
+<label class="etiquetacampo" for="nombre">NOMBRES</label>
+<input type="text" id="nombre" class="campotexto" required>
+</div>
+<div class="campo">
+<label class="etiquetacampo" for="apellido">APELLIDOS</label>
+<input type="text" id="apellido" class="campotexto" required>
+</div>
+</div>
+
+<div class="fila">
+<div class="campo">
+<label class="etiquetacampo" for="dni">NÚMERO DE DNI</label>
+<input type="text" id="dni" class="campotexto" required>
+</div>
+<div class="campo">
+<label class="etiquetacampo" for="fecha">FECHA DE NACIMIENTO</label>
+<input type="date" id="fecha" class="campotexto" required>
+</div>
+</div>
+
+<div class="fila">
+<div class="campo">
+<label class="etiquetacampo" for="correo">CORREO ELECTRÓNICO</label>
+<input type="email" id="correo" class="campotexto" required>
+</div>
+<div class="campo">
+<label class="etiquetacampo" for="telefono">TELÉFONO / CELULAR</label>
+<input type="text" id="telefono" class="campotexto" required>
+</div>
+</div>
+
+<div class="fila">
+<div class="campo">
+<label class="etiquetacampo" for="password">CONTRASEÑA</label>
+<input type="password" id="password" class="campotexto" required>
+</div>
+<div class="campo">
+<label class="etiquetacampo" for="confirmar">CONFIRMAR CONTRASEÑA</label>
+<input type="password" id="confirmar" class="campotexto" required>
+</div>
+</div>
+
+<div class="fila">
+<div class="campo">
+<label class="etiquetacampo" for="departamento">DEPARTAMENTO</label>
+<select id="departamento" class="campotexto" required>
+<option disabled selected>Selecciona tu departamento</option>
+<option>Lima</option>
+<option>Arequipa</option>
+<option>Cusco</option>
+<option>Piura</option>
+</select>
+</div>
+<div class="campo">
+<label class="etiquetacampo" for="provincia">PROVINCIA</label>
+<select id="provincia" class="campotexto" required>
+<option disabled selected>Selecciona tu provincia</option>
+<option>Lima</option>
+<option>Trujillo</option>
+<option>Chiclayo</option>
+<option>Arequipa</option>
+</select>
+</div>
+</div>
+
+<div class="fila">
+<div class="campo">
+<label class="etiquetacampo" for="distrito">DISTRITO</label>
+<select id="distrito" class="campotexto" required>
+<option disabled selected>Selecciona tu distrito</option>
+<option>Miraflores</option>
+<option>San Isidro</option>
+<option>Santiago de Surco</option>
+<option>La Molina</option>
+</select>
+</div>
+<div class="campo">
+<label class="etiquetacampo" for="direccion">DIRECCIÓN</label>
+<input type="text" id="direccion" class="campotexto" required>
+</div>
+</div>
+
+</div>
+
+<br><br>
+
+<p align="center">
+<button type="submit" class="botoncrearcuenta">CREAR CUENTA</button>
+</p>
+
+<p align="center" id="confirmacion"></p>
+<p align="center" id="datos"></p>
+<p align="center" id="mensaje"></p>
+
+</form>
+
+<br><br>
+
+<p class="footer">© 2025 Elite PC Parts — Todos los derechos reservados</p>
+
+<script src="js/registro.js"></script>
+<script src="js/navbar.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,447 @@
+body {
+    margin: 0;
+    padding: 0 40px;
+    background-color: rgb(18, 20, 26);
+    color: rgb(0, 220, 255);
+    font-family: "Rajdhani", sans-serif;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid rgba(0, 220, 255, 0.12);
+    margin: 4px;
+}
+
+/* MINI MENU */
+ul.minimenu {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    padding: 2px 0;
+    margin: 0;
+}
+
+ul.minimenu li a {
+    text-decoration: none;
+    font-size: 14px;
+    padding: 6px 12px;
+    color: rgb(0, 220, 255);
+}
+
+ul.minimenu li a:hover {
+    color: white;
+}
+
+ul.minimenu li a.activo {
+    background-color: rgb(0, 220, 255);
+    color: black;
+    border-radius: 8px;
+}
+
+/* NAV PRINCIPAL */
+nav.navprincipal {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+div.logonav {
+    width: 25%;
+    text-align: center;
+}
+
+/* MENU */
+ul.menuprincipal {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px;
+    margin: 0;
+    flex: 1;
+}
+
+ul.menuprincipal li a {
+    text-decoration: none;
+    font-size: 21px;
+    padding: 10px 20px;
+    margin: 0 5px;
+    color: cyan;
+    font-family: "Rajdhani", sans-serif;
+    font-weight: 700;
+}
+
+ul.menuprincipal li a:hover {
+    color: rgb(0, 220, 255);
+    background-color: rgba(0, 220, 255, 0.08);
+    border-radius: 8px;
+}
+
+ul.menuprincipal li a.activo {
+    background-color: rgb(0, 220, 255);
+    color: black;
+    border-radius: 8px;
+}
+
+/* CONTENIDO PRINCIPAL */
+div.contenidoproductos {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    align-items: flex-start;
+}
+
+/* Zona que contiene grid + paginacion */
+.zona-productos {
+    flex: 1;       /* ← ocupa todo el espacio sobrante al lado del sidebar */
+    min-width: 0;  /* ← permite que el grid se expanda */
+}
+
+/* SIDEBAR */
+aside.categoria-card {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(0, 220, 255, 0.3);
+    border-radius: 15px;
+    padding: 20px;
+    width: 260px;
+    min-width: 260px;
+    text-align: center;
+    font-family: "Orbitron", sans-serif;
+    color: rgb(0, 220, 255);
+}
+
+aside.categoria-card h3 {
+    margin-top: 0;
+    color: rgb(0, 220, 255);
+}
+
+aside.categoria-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+aside.categoria-card li {
+    padding: 7px 0;
+    transition: transform 0.2s ease, color 0.2s ease;
+    cursor: pointer;
+}
+
+aside.categoria-card li:hover {
+    transform: scale(1.05);
+    color: white;
+}
+
+/* GRID PRODUCTOS */
+div.gridproductos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    flex: 1;
+}
+
+img {
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.1);
+}
+
+.producto-card {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(0, 220, 255, 0.3);
+    border-radius: 15px;
+    padding: 10px;
+    text-align: center;
+    font-family: "Orbitron", sans-serif;
+    color: rgb(0, 220, 255);
+    font-size: 18px;
+    font-weight: 500;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.producto-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 10px 25px rgba(0, 220, 255, 0.3);
+}
+
+.producto-card h3 {
+    margin: 15px 0 5px 0;
+    font-size: 18px;
+}
+
+.producto-card p {
+    font-weight: 150;
+    color: rgb(0, 220, 255);
+}
+
+/* FOOTER */
+p.footer {
+    text-align: center;
+    padding: 22px 0;
+    color: rgba(0, 220, 255, 0.3);
+    font-size: 13px;
+    border-top: 1px solid rgba(0, 220, 255, 0.1);
+    margin-top: 20px;
+}
+/* Boton Agregar al carrito */
+.btn-agregar {
+    margin-top: 12px;
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(135deg, #00d4ff, #0066ff);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+.btn-agregar:hover {
+    background: linear-gradient(135deg, #0066ff, #00d4ff);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 212, 255, 0.4);
+}
+
+.btn-agregar:active {
+    transform: translateY(0);
+}
+
+/* ============================================
+   GRID DE 4 COLUMNAS FIJAS
+   ============================================ */
+.gridproductos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* ============================================
+   TARJETA DE PRODUCTO (consistente)
+   ============================================ */
+.producto-card {
+    background: #0d1117;
+    border: 1px solid #1f2937;
+    border-radius: 12px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.producto-card:hover {
+    border-color: #00d4ff;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0, 212, 255, 0.2);
+}
+
+/* Caja de imagen — mismo tamaño para TODAS */
+.producto-img {
+    width: 100%;
+    height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.producto-img img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.producto-card hr {
+    width: 100%;
+    border: none;
+    border-top: 1px solid #1f2937;
+    margin: 8px 0;
+}
+
+.producto-card h3 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 16px;
+    color: #00d4ff;
+    margin: 10px 0 6px;
+    min-height: 40px;        /* altura minima para nombres cortos y largos */
+    display: flex;
+    align-items: center;
+}
+
+.producto-card {
+    background: #0d1117;
+    border: 1px solid #1f2937;
+    border-radius: 12px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: all 0.3s ease;
+    width: 100%;          /* ← AGREGAR esto */
+    box-sizing: border-box; /* ← AGREGAR esto */
+}
+/* ============================================
+   BOTON AGREGAR AL CARRITO
+   ============================================ */
+.btn-agregar {
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(135deg, #00d4ff, #0066ff);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    margin-top: auto;        /* empuja el boton al fondo */
+}
+
+.btn-agregar:hover {
+    background: linear-gradient(135deg, #0066ff, #00d4ff);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 212, 255, 0.4);
+}
+
+/* ============================================
+   PAGINACION
+   ============================================ */
+.paginacion {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+.btn-pag {
+    padding: 10px 16px;
+    background: #0d1117;
+    border: 1px solid #1f2937;
+    color: #e2e8f0;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-width: 40px;
+}
+
+.btn-pag:hover {
+    border-color: #00d4ff;
+    color: #00d4ff;
+}
+
+.btn-pag.activo {
+    background: linear-gradient(135deg, #00d4ff, #0066ff);
+    border-color: #00d4ff;
+    color: white;
+}
+
+/* ============================================
+   BARRA DE FILTROS
+   ============================================ */
+.barra-filtros {
+    margin-bottom: 24px;
+}
+
+.filtros-fila {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.filtros-fila input {
+    background: #0d1117;
+    border: 1px solid #1f2937;
+    border-radius: 6px;
+    padding: 9px 14px;
+    color: #e2e8f0;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 14px;
+    transition: border-color 0.2s;
+}
+
+.filtros-fila input:focus {
+    outline: none;
+    border-color: #00d4ff;
+}
+
+#inputBusqueda   { flex: 1; min-width: 180px; }
+#precioMin,
+#precioMax       { width: 130px; }
+
+.btn-limpiar {
+    padding: 9px 16px;
+    background: transparent;
+    border: 1px solid rgba(0, 212, 255, 0.4);
+    border-radius: 6px;
+    color: #00d4ff;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+
+.btn-limpiar:hover {
+    background: rgba(0, 212, 255, 0.1);
+    border-color: #00d4ff;
+}
+
+/* Botones de categoría */
+.filtros-categorias {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.btn-cat {
+    padding: 6px 14px;
+    background: #0d1117;
+    border: 1px solid #1f2937;
+    border-radius: 20px;
+    color: #94a3b8;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-cat:hover {
+    border-color: #00d4ff;
+    color: #00d4ff;
+}
+
+.btn-cat.activo {
+    background: linear-gradient(135deg, #00d4ff, #0066ff);
+    border-color: #00d4ff;
+    color: white;
+}
+
+/* Contador de resultados */
+.resultado-conteo {
+    margin: 10px 0 0;
+    font-size: 13px;
+    color: rgba(0, 220, 255, 0.6);
+    font-family: 'Rajdhani', sans-serif;
+}
+
+.resultado-conteo.sin-resultados {
+    color: #f87171;
+}
